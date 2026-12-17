@@ -15,34 +15,34 @@ public class Prescription {
 class Details{
 	public String prescriptDetails(String Pateint1) {
 		
-		   if(n.equalsIgnoreCase("fever")) {
+		   if(Patient1.equalsIgnoreCase("fever")) {
 	            return "Paracetamol, Dolo 650";
 	        }
-	        else if (n.equalsIgnoreCase("headache")) {
+	        else if (Patient1.equalsIgnoreCase("headache")) {
 	            return "Paracetamol, Ibuprofen";
 	        }
-	        else if (n.equalsIgnoreCase("cold")) {
+	        else if (Patient1.equalsIgnoreCase("cold")) {
 	            return "Cetirizine, Loratadine";
 	        }
-	        else if (n.equalsIgnoreCase("cough")) {
+	        else if (Patient1.equalsIgnoreCase("cough")) {
 	            return "Dextromethorphan, Guaifenesin";
 	        }
-	        else if (n.equalsIgnoreCase("diabetes")) {
+	        else if (Patient1.equalsIgnoreCase("diabetes")) {
 	            return "Metformin, Sitagliptin";
 	        }
-	        else if (n.equalsIgnoreCase("asthma")) {
+	        else if (Patient1.equalsIgnoreCase("asthma")) {
 	            return "Salbutamol, Budesonide";
 	        }
-	        else if (n.equalsIgnoreCase("malaria")) {
+	        else if (Patient1.equalsIgnoreCase("malaria")) {
 	            return "Artemether, Lumefantrine";
 	        }
-	        else if (n.equalsIgnoreCase("dengue")) {
+	        else if (Patient1.equalsIgnoreCase("dengue")) {
 	            return "Consult a doctor - no specific antiviral tablet";
 	        }
-	        else if (n.equalsIgnoreCase("typhoid")) {
+	        else if (Patient1.equalsIgnoreCase("typhoid")) {
 	            return "Doctor-prescribed antibiotics only";
 	        }
-	        else if (n.equalsIgnoreCase("allergy")) {
+	        else if (Patient1.equalsIgnoreCase("allergy")) {
 	            return "Cetirizine, Fexofenadine";
 	        }
 	        else {
@@ -58,31 +58,31 @@ class Details{
 // 	 if(n.equals("fever")) {
 // 	            return "Paracetamol, Dolo 650";
 // 	        }
-// 	        else if (n.equals("headache")) {
+// 	        else if (Patient1.equals("headache")) {
 // 	            return "Paracetamol, Ibuprofen";
 // 	        }
-// 	        else if (n.equals("cold")) {
+// 	        else if (Patient1.equals("cold")) {
 // 	            return "Cetirizine, Loratadine";
 // 	        }
-// 	        else if (n.equals("cough")) {
+// 	        else if (Patient1.equals("cough")) {
 // 	            return "Dextromethorphan, Guaifenesin";
 // 	        }
-// 	        else if (n.equals("diabetes")) {
+// 	        else if (Patient1.equals("diabetes")) {
 // 	            return "Metformin, Sitagliptin";
 // 	        }
-// 	        else if (n.equals("asthma")) {
+// 	        else if (Patient1.equals("asthma")) {
 // 	            return "Salbutamol, Budesonide";
 // 	        }
-// 	        else if (n.equals("malaria")) {
+// 	        else if (Patient1.equals("malaria")) {
 // 	            return "Artemether, Lumefantrine";
 // 	        }
-// 	        else if (n.equals("dengue")) {
+// 	        else if (Patient1.equals("dengue")) {
 // 	            return "Consult a doctor - no specific antiviral tablet";
 // 	        }
-// 	        else if (n.equals("typhoid")) {
+// 	        else if (Patient1.equals("typhoid")) {
 // 	            return "Doctor-prescribed antibiotics only";
 // 	        }
-// 	        else if (n.equals("allergy")) {
+// 	        else if (Patient1.equals("allergy")) {
 // 	            return "Cetirizine, Fexofenadine";
 // 	        }
 // 	        else {
