@@ -5,15 +5,15 @@ public class Prescription {
 	public static void main(String[] args) {
 		Scanner sc=new Scanner(System.in);
 		System.out.println("Enter the Symptom :");
-		String  Pateint1=sc.nextLine();
+		String  Patient1=sc.nextLine();
 		Details d=new Details();
-		String result=d.prescriptDetails( Pateint1);
+		String result=d.prescriptDetails( Patient1);
 		System.out.println(result);
 	
 }}
 
 class Details{
-	public String prescriptDetails(String Pateint1) {
+	public String prescriptDetails(String Patient1) {
 		
 		   if(Patient1.equalsIgnoreCase("fever")) {
 	            return "Paracetamol, Dolo 650";
